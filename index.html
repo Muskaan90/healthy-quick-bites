@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Healthy Quick Bites – Crunch Without Compromise</title>
+  <meta name="description" content="Healthy Quick Bites offers premium snacks made from quinoa, bajra, ragi, banana, and millets. Guilt-free crunching for health-conscious Indians." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="logo">
+      <span class="logo-icon">🌿</span>
+      <span class="logo-text">Healthy <strong>Quick Bites</strong></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#products">Products</a></li>
+      <li><a href="#benefits">Benefits</a></li>
+      <li><a href="#ingredients">Ingredients</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <a href="#shop" class="btn-nav">Shop Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#products">Products</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#ingredients">Ingredients</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#about">About</a>
+    <a href="#shop" class="mobile-shop">Shop Now</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-orbs">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">🌱 100% Natural &amp; Vegan</div>
+    <h1 class="hero-title">Crunch Without<br/><span class="gradient-text">Compromise</span></h1>
+    <p class="hero-sub">Premium snacks crafted from ancient supergrains — quinoa, bajra, ragi, banana &amp; millets. Taste the goodness, feel the difference.</p>
+    <div class="hero-cta-group">
+      <a href="#shop" class="btn-primary" id="heroShopBtn">Shop Now <span>→</span></a>
+      <a href="#products" class="btn-ghost">Explore Range</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><strong>50K+</strong><span>Happy Snackers</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>5</strong><span>Superfood Flavors</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>0g</strong><span>Trans Fat</span></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="floating-chips-scene">
+      <div class="chip-orbit orbit1"><div class="chip-item chip-a">🌾</div></div>
+      <div class="chip-orbit orbit2"><div class="chip-item chip-b">🍌</div></div>
+      <div class="chip-orbit orbit3"><div class="chip-item chip-c">🌿</div></div>
+      <div class="main-product-circle">
+        <div class="product-glow"></div>
+        <div class="product-emoji">🥨</div>
+        <div class="product-label">Quinoa Crunch</div>
+      </div>
+      <div class="floating-badge badge-top">No Preservatives</div>
+      <div class="floating-badge badge-bottom">High Protein</div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-dot"></div>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Our Range</div>
+      <h2>Five Flavors of <span class="gradient-text">Goodness</span></h2>
+      <p>Every pack is a celebration of ancient Indian supergrains, baked to crispy perfection.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card" data-flavor="quinoa">
+        <div class="product-card-glow"></div>
+        <div class="product-icon-wrap">
+          <div class="product-icon">🌾</div>
+        </div>
+        <div class="product-tag">Best Seller</div>
+        <h3>Quinoa Crunch</h3>
+        <p>Complete protein power with a satisfying crunch. Loaded with all 9 essential amino acids.</p>
+        <div class="product-meta">
+          <div class="product-macros">
+            <span>12g Protein</span>
+            <span>3g Fiber</span>
+          </div>
+          <div class="product-price">₹89 <small>/pack</small></div>
+        </div>
+        <button class="btn-add-cart" onclick="addToCart('Quinoa Crunch')">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-flavor="bajra">
+        <div class="product-card-glow"></div>
+        <div class="product-icon-wrap">
+          <div class="product-icon">🌱</div>
+        </div>
+        <h3>Bajra Bites</h3>
+        <p>Pearl millet magic — iron-rich and energy-packed for your busy day.</p>
+        <div class="product-meta">
+          <div class="product-macros">
+            <span>8g Protein</span>
+            <span>5g Fiber</span>
+          </div>
+          <div class="product-price">₹79 <small>/pack</small></div>
+        </div>
+        <button class="btn-add-cart" onclick="addToCart('Bajra Bites')">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-flavor="ragi">
+        <div class="product-card-glow"></div>
+        <div class="product-icon-wrap">
+          <div class="product-icon">🍂</div>
+        </div>
+        <div class="product-tag">New</div>
+        <h3>Ragi Crisps</h3>
+        <p>Finger millet — the calcium king. Crunchy, earthy, and incredibly nutritious.</p>
+        <div class="product-meta">
+          <div class="product-macros">
+            <span>7g Protein</span>
+            <span>6g Fiber</span>
+          </div>
+          <div class="product-price">₹84 <small>/pack</small></div>
+        </div>
+        <button class="btn-add-cart" onclick="addToCart('Ragi Crisps')">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-flavor="banana">
+        <div class="product-card-glow"></div>
+        <div class="product-icon-wrap">
+          <div class="product-icon">🍌</div>
+        </div>
+        <h3>Banana Chips</h3>
+        <p>Sun-kissed Kerala bananas, thinly sliced and baked with a hint of coconut.</p>
+        <div class="product-meta">
+          <div class="product-macros">
+            <span>2g Protein</span>
+            <span>4g Fiber</span>
+          </div>
+          <div class="product-price">₹69 <small>/pack</small></div>
+        </div>
+        <button class="btn-add-cart" onclick="addToCart('Banana Chips')">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-flavor="millet">
+        <div class="product-card-glow"></div>
+        <div class="product-icon-wrap">
+          <div class="product-icon">✨</div>
+        </div>
+        <div class="product-tag">Fan Fav</div>
+        <h3>Millet Mix</h3>
+        <p>A blend of foxtail, little &amp; kodo millet — the ultimate superfood snack medley.</p>
+        <div class="product-meta">
+          <div class="product-macros">
+            <span>10g Protein</span>
+            <span>7g Fiber</span>
+          </div>
+          <div class="product-price">₹94 <small>/pack</small></div>
+        </div>
+        <button class="btn-add-cart" onclick="addToCart('Millet Mix')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section id="benefits">
+  <div class="container">
+    <div class="section-header light">
+      <div class="section-tag">Why Choose Us</div>
+      <h2>Snacking <span class="gradient-text-light">Reimagined</span></h2>
+      <p>We believe great taste and great health are not opposites.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-icon">💪</div>
+        <h3>High Protein</h3>
+        <p>Each pack delivers significant plant protein to fuel your muscles and keep you full longer.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🚫</div>
+        <h3>No Junk</h3>
+        <p>Zero artificial flavors, colors, or preservatives. What you see is what you eat.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🔥</div>
+        <h3>Low Calorie</h3>
+        <p>Baked, not fried. Significantly fewer calories without sacrificing that satisfying crunch.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🌾</div>
+        <h3>Gluten Options</h3>
+        <p>Multiple gluten-free varieties suitable for sensitive stomachs and celiac-friendly diets.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🧬</div>
+        <h3>Gut Friendly</h3>
+        <p>High dietary fiber supports healthy digestion and a thriving gut microbiome.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🌿</div>
+        <h3>100% Vegan</h3>
+        <p>Plant-based goodness. Cruelty-free and kind to the planet as well as your body.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INGREDIENTS -->
+<section id="ingredients">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">The Power Within</div>
+      <h2>Ancient Grains, <span class="gradient-text">Modern Nutrition</span></h2>
+      <p>Each ingredient is handpicked for its nutritional profile and taste.</p>
+    </div>
+    <div class="ingredients-timeline">
+      <div class="ingredient-item">
+        <div class="ingredient-icon-wrap"><span>🌾</span></div>
+        <div class="ingredient-content">
+          <h3>Quinoa</h3>
+          <p>The complete protein grain with all 9 essential amino acids. Supports muscle recovery and sustained energy.</p>
+          <div class="ingredient-tags"><span>Complete Protein</span><span>Amino Acids</span><span>Iron-Rich</span></div>
+        </div>
+      </div>
+      <div class="ingredient-item reverse">
+        <div class="ingredient-icon-wrap"><span>🌱</span></div>
+        <div class="ingredient-content">
+          <h3>Bajra (Pearl Millet)</h3>
+          <p>A powerhouse of iron and magnesium. Traditionally consumed across India for sustained energy and warmth.</p>
+          <div class="ingredient-tags"><span>Iron Rich</span><span>Energy Boost</span><span>Heart Healthy</span></div>
+        </div>
+      </div>
+      <div class="ingredient-item">
+        <div class="ingredient-icon-wrap"><span>🍂</span></div>
+        <div class="ingredient-content">
+          <h3>Ragi (Finger Millet)</h3>
+          <p>The calcium champion of Indian grains. Excellent for bone health and has a low glycemic index.</p>
+          <div class="ingredient-tags"><span>Calcium King</span><span>Low GI</span><span>Bone Health</span></div>
+        </div>
+      </div>
+      <div class="ingredient-item reverse">
+        <div class="ingredient-icon-wrap"><span>🍌</span></div>
+        <div class="ingredient-content">
+          <h3>Banana</h3>
+          <p>Nature's energy bar — rich in potassium, natural sugars, and B6 vitamins for brain function.</p>
+          <div class="ingredient-tags"><span>Potassium</span><span>Natural Energy</span><span>Vitamin B6</span></div>
+        </div>
+      </div>
+      <div class="ingredient-item">
+        <div class="ingredient-icon-wrap"><span>✨</span></div>
+        <div class="ingredient-content">
+          <h3>Millets Blend</h3>
+          <p>Foxtail, little &amp; kodo millets combined — a fiber-rich, antioxidant-packed superfood trio.</p>
+          <div class="ingredient-tags"><span>High Fiber</span><span>Antioxidants</span><span>Diabetic Safe</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-header light">
+      <div class="section-tag">Real People, Real Results</div>
+      <h2>What Our <span class="gradient-text-light">Snackers Say</span></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card featured">
+        <div class="testi-stars">★★★★★</div>
+        <p>"I've tried so many 'healthy' snacks that taste like cardboard. Healthy Quick Bites Quinoa Crunch is genuinely delicious. My gym bag always has a pack!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">AR</div>
+          <div>
+            <strong>Aarav Reddy</strong>
+            <span>Fitness Enthusiast, Hyderabad</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"As a nutritionist, I recommend these to my clients. The ingredient transparency and macro profile are impressive."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">PS</div>
+          <div>
+            <strong>Priya Sharma</strong>
+            <span>Certified Nutritionist, Mumbai</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"The Millet Mix is my 4pm lifesaver at the office. No mid-afternoon energy crash anymore!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">RK</div>
+          <div>
+            <strong>Rohit Kumar</strong>
+            <span>Software Engineer, Bengaluru</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"I switched from regular chips to Bajra Bites last month. Already feeling lighter and more energetic. Love the taste!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SM</div>
+          <div>
+            <strong>Sneha Mehta</strong>
+            <span>Yoga Instructor, Pune</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"My kids love the Banana Chips and I love that they're eating something healthy. Win-win!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">DG</div>
+          <div>
+            <strong>Deepa Gupta</strong>
+            <span>Mother of two, Delhi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-visual">
+        <div class="about-image-wrap">
+          <div class="about-glow"></div>
+          <div class="about-icon-grid">
+            <div class="about-icon-item">🌾</div>
+            <div class="about-icon-item">💚</div>
+            <div class="about-icon-item">🇮🇳</div>
+            <div class="about-icon-item">🌱</div>
+          </div>
+        </div>
+        <div class="about-quote">"Snacking should feel good — inside and out."</div>
+      </div>
+      <div class="about-text">
+        <div class="section-tag">Our Story</div>
+        <h2>Born from a <span class="gradient-text">Passion</span> for Real Food</h2>
+        <p>Healthy Quick Bites was founded in 2022 by a group of nutritionists, food scientists, and snack lovers who were tired of choosing between taste and health at 3pm.</p>
+        <p>We went back to India's roots — the ancient grains that powered civilizations — and reimagined them as crave-worthy modern snacks. Every recipe was tested over 100+ iterations to get that perfect crunch.</p>
+        <p>Today, we're proud to be trusted by <strong>50,000+ health-conscious Indians</strong> who refuse to compromise on taste or nutrition.</p>
+        <div class="about-values">
+          <div class="value-pill">🌿 Sustainably Sourced</div>
+          <div class="value-pill">🏭 Made in India</div>
+          <div class="value-pill">🔬 Lab Tested</div>
+          <div class="value-pill">♻️ Eco Packaging</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA / SHOP -->
+<section id="shop">
+  <div class="container">
+    <div class="cta-box">
+      <div class="cta-orbs">
+        <div class="cta-orb cta-orb1"></div>
+        <div class="cta-orb cta-orb2"></div>
+      </div>
+      <div class="cta-content">
+        <div class="section-tag light-tag">Limited Time Offer</div>
+        <h2>Start Your <span class="gradient-text-light">Healthy Journey</span> Today</h2>
+        <p>Get a Starter Pack of all 5 flavors and discover your favorite. Free delivery on orders above ₹299.</p>
+        <div class="cta-offer-box">
+          <div class="offer-item">🎁 Starter Pack — All 5 Flavors</div>
+          <div class="offer-item">🚚 Free Delivery above ₹299</div>
+          <div class="offer-item">💯 30-Day Taste Guarantee</div>
+        </div>
+        <div class="cta-buttons">
+          <a href="#" class="btn-primary-large" id="shopNowBtn" onclick="openShop(event)">Shop Now — ₹399 <span class="orig-price">₹499</span></a>
+          <a href="#products" class="btn-ghost-light">See All Products</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-icon">🌿</span>
+          <span class="logo-text">Healthy <strong>Quick Bites</strong></span>
+        </div>
+        <p>Crunch Without Compromise. Ancient grains, modern snacking.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="Facebook">👥</a>
+          <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Quinoa Crunch</a></li>
+          <li><a href="#products">Bajra Bites</a></li>
+          <li><a href="#products">Ragi Crisps</a></li>
+          <li><a href="#products">Banana Chips</a></li>
+          <li><a href="#products">Millet Mix</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#benefits">Why Us</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Healthy Quick Bites. Made with 💚 in India. All rights reserved.</p>
+      <p>FSSAI License: 12345678901234 | All natural ingredients, no artificial additives.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- CART TOAST -->
+<div id="cartToast" class="cart-toast">
+  <span id="cartToastMsg">Added to cart!</span>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
